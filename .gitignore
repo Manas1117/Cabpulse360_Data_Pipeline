@@ -1,0 +1,23 @@
+# Environment files
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Databricks temp
+*.dbc
+
+# Mac
+.DS_Store
+
+# Secrets
+*.pem
+*.key
+
+# Jupyter / Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual env
+venv/
+.env/
